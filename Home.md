@@ -5,7 +5,7 @@
 - 路径
 /product/addOne
 - 内容
-***json
+```json
 {
 	"productName": "car_low",
 	"productType": "中云智.巡",
@@ -21,4 +21,4 @@
 	"keyboarder": "李四",
 	"keyboarderPhone": "66666666",
 }
-***
+```
