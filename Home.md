@@ -36,7 +36,7 @@ get
 ```
 productId="1234"                 //产品id
 ```
--response
+- response
 ```json
 {
 	"id": 1,				//int,序列号
@@ -147,7 +147,7 @@ post
 }
 ```
 
-#### 1.1.6分页展示所有数据
+#### 1.1.6模糊查询
 - 路径
 /product/findByKeyword
 - request方法
