@@ -33,7 +33,9 @@ int数值
 - request方法
 get
 - request参数
+```
 productId="1234"                 //产品id
+```
 -response
 ```json
 {
@@ -92,7 +94,9 @@ int数值
 - request方法
 get
 - request参数
+```
 productId="eeeeeet56"                       //String,产品id
+```
 - response
 int数值
 #### 1.1.5分页展示所有数据
